@@ -1,0 +1,997 @@
+/* Reset simple */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background: #050811;
+  color: #f2f2f2;
+  font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+}
+
+
+body {
+  line-height: 1.5;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Espacio vertical entre secciones */
+.section:not(:first-of-type) {
+  margin-top: 40px;   /* ajustá a 32 / 48 según te guste */
+}
+
+
+.section-dark {
+  background: radial-gradient(circle at top, #131a2c 0, #050811 60%, #020206 100%);
+}
+
+/* Secciones con gráficos Flourish más compactos */
+.section-chart .section-inner {
+  padding-top: 32px;
+  padding-bottom: 24px;
+}
+
+
+/* Sección de introducción: dos frases lado a lado */
+#intro-text .intro-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+#intro-text .intro-quote {
+  margin: 0;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+
+/* TAQUILLA: hacer el título sticky dentro de la sección */
+#money.section-chart {
+  align-items: flex-start; /* que el contenido arranque arriba */
+}
+
+#money .section-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 120vh; /* da más recorrido de scroll dentro de la sección */
+}
+
+#money h2 {
+  position: sticky;
+  top: 24px;
+  z-index: 2;
+  margin-bottom: 8px;
+}
+
+
+#survey.section-chart {
+  align-items: flex-start;   /* el contenido arranca arriba, no centrado */
+}
+
+#survey.section-chart .section-inner {
+  min-height: 110vh;         /* hay recorrido de scroll dentro de la sección */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#survey.section-chart h2 {
+  position: sticky;
+  top: 24px;
+  z-index: 1;
+  margin-bottom: 8px;
+}
+
+
+/* Cajitas/steps en la sección de encuesta */
+#survey .survey-step {
+  position: relative;
+  max-width: 680px;
+  margin: -16px auto 0;        /* pequeño solapado sobre el gráfico */
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: rgba(6, 10, 24, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+}
+
+#survey .survey-step-text {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+}
+
+/* Imágenes dentro del step */
+#survey .survey-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+#survey .survey-images img {
+  max-width: 48%;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Cajita final con imágenes de escenas */
+#survey .survey-contrast {
+  max-width: 780px;
+  margin: 24px auto 0;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: rgba(6, 10, 24, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+  text-align: left;
+  font-size: 0.98rem;
+}
+
+#survey .survey-contrast-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: center;
+}
+
+#survey .survey-contrast-link img {
+  max-width: 48%;
+  border-radius: 12px;
+  display: block;
+}
+
+.section-hero {
+  background: url("imagenes/fondo2.png") center/cover no-repeat;
+  position: relative;     
+  height: 100vh;
+  overflow: hidden;
+}
+
+.section-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.85)
+  );
+  pointer-events: none;
+  z-index: 0;   /* queda detrás del texto */
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* Altura de estas 3 secciones */
+.section-coraline,
+.section-style-laika,
+.section-wildwood {
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* 1) CORALINE – texto a la derecha */
+.section-coraline {
+  justify-content: flex-end;
+  padding-right: 6vw;
+  background-image: url("imagenes/coraline1.png");
+}
+
+/* 2) ESTILO LAIKA – texto centrado */
+.section-style-laika {
+  justify-content: center;
+  background-image: url("imagenes/bts1.png");
+}
+
+/* 3) WILDWOOD – texto centrado */
+.section-wildwood {
+  justify-content: center;
+  background-image: url("imagenes/wildwood1.png");
+}
+/* Overlay oscuro SOLO sobre el fondo, no sobre el texto */
+.section-coraline::before,
+.section-style-laika::before,
+.section-wildwood::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center,
+              rgba(0, 0, 0, 0.15),
+              rgba(0, 0, 0, 0.85));
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* El bloque de texto siempre por encima del overlay */
+.section-text {
+  max-width: 520px;
+  color: #f5f5f5;
+  text-shadow: none;
+  position: relative;
+  z-index: 1;
+}
+
+.section-text h1 {
+  margin-bottom: 12px;
+}
+
+.section-text h2 {
+  font-size: 1rem;
+  margin-top: 8px;
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.section-text-right {
+  text-align: right;
+}
+
+.section-text-center {
+  text-align: center;
+}
+
+/* 11: SECCIÓN EPÍLOGO INTERACTIVO */
+.section-epilogo .section-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.epilogo-inner {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+}
+
+.epilogo-left,
+.epilogo-right {
+  flex: 1;
+}
+
+/* Tarjeta del hover */
+.hover-card {
+  background: rgba(10, 14, 28, 0.9);
+  border-radius: 18px;
+  padding: 20px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+}
+
+.hover-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+/* Contenedor de las dos imágenes */
+.hover-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+/* Imágenes base + hover */
+.hover-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+.hover-img.hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.02);
+}
+
+/* Efecto al pasar el mouse */
+.hover-image:hover .hover-img.hover {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hover-image:hover .hover-img.base {
+  opacity: 0;
+  transform: scale(0.98);
+}
+
+.hover-caption {
+  font-size: 0.9rem;
+  color: #c2c7d6;
+}
+
+/* Imagen y texto de la derecha */
+.epilogo-static {
+  width: 100%;
+  border-radius: 18px;
+  margin-bottom: 12px;
+}
+
+.epilogo-text {
+  font-size: 0.95rem;
+  max-width: 460px;
+  color: #d9dff0;
+}
+
+
+/* Títulos */
+h1, h2, h3 {
+  font-family: "Cinzel", "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 50px;
+  text-align: center;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  text-align: center;
+  margin-top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+/* HERO */
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 900px;
+  text-align: center;
+  color: #f5f5f5;
+  text-shadow: 0 14px 30px rgba(0, 0, 0, 0.8);
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  margin-top: 20px;
+}
+
+.hero-subtitle {
+  margin-top: 10px;
+  color: #d0d0d0;
+}
+
+.scroll-indicator {
+  display: inline-block;
+  margin-top: 30px;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* Cabeceras de sección */
+.section-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.section-header p {
+  max-width: 640px;
+  margin: 0 auto;
+  color: #c2c7d6;
+}
+
+/* 2 y 3: personajes */
+.characters-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;   /* todas las tarjetas se apoyan abajo */
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.character-card {
+  position: relative;
+  text-align: center;
+  cursor: pointer;
+  max-width: 220px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  /* NUEVO: layout en columna */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Imagen con altura fija para todas */
+.character-card img {
+  height: 340px;      /* ajusta si la querés más grande/chica */
+  width: auto;
+  display: block;
+}
+
+/* Título con altura mínima para compensar títulos en 1 o 2 líneas */
+.character-card h3 {
+  margin-top: 12px;
+  min-height: 48px;   /* asegura espacio para 2 líneas aprox. */
+}
+
+/* Año ya queda al final porque la tarjeta es una columna */
+.character-card {
+  position: relative;
+  text-align: center;
+  cursor: pointer;
+  max-width: 150px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Tooltip */
+.character-card::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 120%;
+  width: 260px;
+  padding: 10px 12px;
+  background: rgba(5, 8, 17, 0.95);
+  color: #f2f2f2;
+  font-size: 0.8rem;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.8);
+}
+
+.character-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.9);
+}
+
+.character-card:hover::after {
+  opacity: 1;
+}
+
+/* Caja general de cada personaje */
+.other-character {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* altura máxima común para todos */
+  max-height: 480px;
+}
+
+/* Imagen base de los personajes */
+.other-character-img {
+  max-height: 420px;   /* tamaño base de la caja de imagen */
+  width: auto;
+}
+
+/* Wybie un poco más chico */
+.other-character-img-wybie {
+  transform: scale(0.9);
+  transform-origin: bottom center;  /* se achica pero apoyado en el piso */
+}
+
+/* El gato aún más chico */
+.other-character-img-cat {
+  transform: scale(0.80);
+  transform-origin: bottom center;
+}
+
+
+/* SECCIÓN CAMBIO CORALINE*/
+.section-coraline {
+  background: url("imagenes/coraline1.png") center/cover no-repeat;
+  position: relative;
+  height: 100vh;
+}
+/* SECCIÓN CAMBIO WILDWOOD*/
+.section-wildwood {
+  background: url("imagenes/wildwood1.png") center/cover no-repeat;
+  position: relative;
+  height: 100vh;
+}
+
+/* SECCIÓN PREMIOS */
+.awards-simple-inner {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.awards-simple {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Cada premio es una fila con título + pósters */
+.award-row {
+  padding: 12px 0 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.award-row:first-of-type {
+  border-top: none;
+}
+
+.award-name {
+  text-align: left;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+/* Pósters centrados, para que un solo poster (Golden Globes) no quede “perdido” */
+.award-row-movies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   /* centra 1 o varios */
+  gap: 20px;
+}
+
+/* Cada póster con caption debajo, sin caja grande */
+.award-poster {
+  text-align: center;
+  max-width: 180px;
+}
+
+.award-poster img {
+  display: block;
+  height: 260px;        /* usamos altura fija y dejamos que el ancho se ajuste */
+  width: auto;          /* respeta el ratio del póster (no lo recorta) */
+  border-radius: 12px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.8);
+}
+
+/* Caption */
+.award-poster figcaption {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #d0d4e0;
+  line-height: 1.4;
+}
+
+.award-poster figcaption strong {
+  font-family: "Cinzel", serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.82rem;
+}
+/* agregado premios */
+/* Barra de filtros de premios */
+.awards-filter {
+  margin: 24px 0 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.awards-filter-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(5, 8, 17, 0.9);
+  color: #f5f5f5;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.awards-filter-btn.active {
+  background: #f6f0e3;
+  color: #050811;
+}
+
+/* Por defecto oculto todas las filas de premios... */
+.award-row {
+  display: none;
+}
+
+/* ...y la “activa” se muestra (la manejamos con JS) */
+.award-row.active {
+  display: block;
+}
+
+
+/* 5: imágenes + AOS */
+.two-rows {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.row-block {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.row-image img {
+  width: 420px;
+  border-radius: 18px;
+  display: block;
+  margin-left: 20px;
+}
+
+.row-text h2 {
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.row-text p {
+  max-width: 520px;
+  color: #d0d4e0;
+}
+
+/* 6: frames */
+.frames-section {
+  position: relative;
+}
+
+.frames-inner {
+  position: relative;
+  padding-top: 100px;
+}
+
+.frames-sticky {
+  position: sticky;
+  top: 80px;
+  text-align: center;
+}
+
+.frame-viewer {
+  margin-top: 30px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.frame-viewer img {
+  width: 600px;
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
+}
+
+#frameCounter {
+  font-size: 0.8rem;
+  color: #c2c7d6;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Para que haya espacio de scroll en esta sección */
+.frames-section .section-inner {
+  height: 2000px; /* se puede ajustar luego */
+}
+
+/* 7: proceso */
+.proceso-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.proceso-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 24px;
+  flex-wrap: wrap;              /* si no entra en ancho, baja a otra fila */
+}
+
+.proceso-item {
+  max-width: 340px;
+  text-align: left;
+  flex: 1 1 260px;              /* se adaptan mejor al ancho disponible */
+}
+
+
+.proceso-item img,
+.proceso-item video {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.proceso-item p {
+  font-size: 0.9rem;
+  color: #d0d4e0;
+}
+
+/* Video tipo "short" en la sección de proceso */
+.proceso-video-frame {
+  width: 100%;
+  max-width: 260px;        /* se ve como un celu vertical */
+  margin: 0 auto 12px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+}
+
+.process-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+
+/* 8: trailers */
+.trailers-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Contenedor general de video + botones */
+.trailer-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Video de BTS más chico para que entre con la botonera */
+.trailer-video {
+  width: 80%;          /* ocupa menos que todo el ancho */
+  max-width: 960px;    /* límite en pantallas grandes */
+  height: auto;
+  max-height: 65vh;    /* clave: así dejan espacio para los botones */
+  border-radius: 24px;
+  background: #000;
+}
+
+
+#trailerIframe {
+  width: 100%;
+  max-width: 1100px;
+  height: 580px;
+  border-radius: 18px;
+  background: #111;
+}
+
+.trailer-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.trailer-btn {
+  min-width: 150px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 8px 14px;
+  background: #050811;
+  color: #f2f2f2;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.trailer-btn span {
+  display: block;
+  font-size: 0.75rem;
+  color: #c2c7d6;
+}
+
+.trailer-btn.active {
+  background: #f6f0e3;
+  color: #050811;
+}
+
+/* 9: wildwood intro */
+.wildwood-inner {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.wildwood-text p {
+  color: #d0d4e0;
+  max-width: 540px;
+  margin-left: 35px;
+}
+
+.wildwood-image img {
+  width: 420px;
+  border-radius: 18px;
+}
+
+/* 10: seccion partida en dos */
+.split-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.split-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50%;
+  gap: 40px;
+}
+
+.split-text {
+  flex: 1;
+}
+
+.split-text p {
+  color: #d0d4e0;
+  max-width: 520px;
+}
+
+.split-image {
+  flex: 1;
+}
+
+.split-image img {
+  width: 100%;
+  max-width: 540px;
+  border-radius: 18px;
+}
+
+/* 11: footer */
+/* SECCIÓN FINAL PEQUEÑA, TIPO CORALINE/STYLE/WILDWOOD */
+.section-final-hero {
+  height: 50vh;  /* sección más baja */
+  background-image: url("imagenes/characters.png");
+  background-position: center bottom;
+  background-size: contain;
+  background-repeat: no-repeat;
+  align-items: flex-start;     /* texto arriba */
+}
+
+/* Overlay suave solo sobre la imagen, el texto queda limpio arriba */
+.section-final-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.7) 35%,
+    transparent 80%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Texto de esta sección */
+.section-final-hero .section-text {
+  margin-top: 50px;    /* lo baja un poquito desde el borde superior */
+  text-align: center;
+  position: relative;
+  z-index: 1;          /* por encima del overlay */
+}
+
+/* Frase final grande, tipo cierre de película */
+.section .final-quote {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  line-height: 1.35;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* Cierre "frame-by-frame" más ancho */
+#frame-by-frame .section-text {
+  max-width: 1100px;      /* mucho más ancho que los 520px por defecto */
+  margin: 0 auto;
+  color: #c2c7d6;
+}
+
+/* Ajustes finos del texto final */
+#frame-by-frame .final-quote {
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  line-height: 1.4;
+}
+
+
+/* FOOTER SIMPLE, SIN IMAGEN */
+.footer-simple {
+  background: #050811;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  padding: 16px 40px 22px;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.footer-simple .footer-meta {
+  margin-bottom: 4px;
+}
+
+.footer-simple .footer-credit {
+  font-size: 0.9rem;
+}
+
+.audio-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.55);
+  color: #f5f5f5;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+
+.audio-toggle.playing {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000414;
+}
+
+
+@media (max-width: 1200px) {
+  .section-inner {
+    padding: 32px 24px;
+    height: auto;
+  }
+
+  .row-block,
+  .wildwood-inner,
+  .split-row,
+  .proceso-grid {
+    flex-direction: column;
+  }
+
+  .frames-section .section-inner {
+    height: 1400px;
+  }
+}

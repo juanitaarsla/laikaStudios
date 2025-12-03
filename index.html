@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Laika Studios – Scrollytelling Coraline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tipografías (puedes cambiarlas por las exactas que uses) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CONTENEDOR GENERAL -->
+  <main>
+
+<!-- 1) INTRO HERO (solo título + CTA) -->
+<section id="intro" class="section section-hero">
+  <div class="section-inner hero-inner">
+    <div class="hero-content">
+      <h1>Laika Studios</h1>
+      <span class="scroll-indicator">Desliza para explorar</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- TEXTO DE INTRODUCCIÓN (dos columnas) -->
+<section id="intro-text" class="section">
+  <div class="section-inner intro-duo">
+    <h3 class="intro-quote">
+      Laika Entertainment, LLC. es un estudio estadounidense de animación que cambió
+      la historia del stop-motion.
+    </h3>
+    <h3 class="intro-quote">
+      Recorré sus largometrajes y conocé el mundo de Coraline para descubrir por qué
+      sigue siendo el corazón de LAIKA más un adelanto de la nueva película en proceso.
+    </h3>
+  </div>
+</section>
+
+
+    <!-- 2) PERSONAJES PRINCIPALES LAIKA -->
+    <section id="personajes-laika" class="section section-dark">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Presentando a los personajes</h2>
+          <p>Haz hover para conocer la película. Haz click para escuchar una breve escena.</p>
+        </header>
+
+        <div class="characters-grid">
+          <!-- Ejemplo de tarjeta de personaje -->
+          <article class="character-card"
+                   data-tooltip="Coraline abre una puerta a un mundo que parece perfecto… hasta que deja de serlo."
+                   data-audio="audio/coraline.mp3">
+            <img src="imagenes/character-coraline.png" alt="Coraline" />
+            <h3>Coraline</h3>
+            <p class="year">2009</p>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="Norman ve y habla con los muertos, y es el único que puede salvar a su pueblo."
+                   data-audio="audio/paranorman.mp3">
+            <img src="imagenes/character-paranorman.png" alt="ParaNorman" />
+            <h3>ParaNorman</h3>
+            <p class="year">2012</p>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="Eggs creció bajo tierra con los Boxtrolls, y ahora debe defenderlos del mundo humano."
+                   data-audio="audio/boxtrolls.mp3">
+            <img src="imagenes/character-boxtrolls.png" alt="The Boxtrolls" />
+            <h3>The Boxtrolls</h3>
+            <p class="year">2014</p>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="Kubo teje historias con origami mágico mientras enfrenta a dioses y monstruos."
+                   data-audio="audio/kubo.mp3">
+            <img src="imagenes/character-kubo.png" alt="Kubo and the Two Strings" />
+            <h3>Kubo and the Two Strings</h3>
+            <p class="year">2016</p>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="Mr. Link quiere dejar de ser el último eslabón perdido y encontrar su lugar en el mundo."
+                   data-audio="audio/missinglink.mp3">
+            <img src="imagenes/character-missing-link.png" alt="Missing Link" />
+            <h3>Missing Link</h3>
+            <p class="year">2019</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAQUILLA  -->
+    <section id="money" class="section section-dark section-chart">
+    <div class="section-inner">
+    <h2>Taquilla mundial de LAIKA</h2>
+
+    <div
+      class="flourish-embed"
+      data-src="story/3439058"
+      data-height="65vh">
+    </div>
+
+    <p>
+      Recorre la taquilla de cada película.  
+      <a href="#story/3439058/slide-1"></a>
+    </p>
+
+    <div class="recto izq">
+      <p>
+        Coraline abrió el camino en 2009…
+      </p>
+      <a href="#story/3439058/slide-2"></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- 4) SECCIÓN PREMIOS -->
+<section id="premios" class="section section-dark">
+  <div class="section-inner awards-simple-inner">
+    <header class="section-header">
+      <h2>Premios que abrieron puertas</h2>
+      <p>
+        Coraline y el resto de las películas de LAIKA fueron dejando huellas en distintos premios.
+        Cada póster marca un momento de reconocimiento.
+      </p>
+    </header>
+
+    <!-- BARRA DE FILTROS -->
+    <div class="awards-filter">
+      <button class="awards-filter-btn active" data-filter="annie">Premios Annie</button>
+      <button class="awards-filter-btn" data-filter="bafta">BAFTA</button>
+      <button class="awards-filter-btn" data-filter="golden">Golden Globes</button>
+      <button class="awards-filter-btn" data-filter="ves">VES</button>
+      <button class="awards-filter-btn" data-filter="academy">Oscars</button>
+    </div>
+
+    <div class="awards-simple">
+
+      <!-- ANNIE -->
+      <div class="award-row" data-category="annie" data-aos="fade-up">
+        <h3 class="award-name">Premios Annie</h3>
+        <div class="award-row-movies">
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="60">
+            <img src="imagenes/premio-coraline.png" alt="Coraline" />
+            <figcaption>
+              <strong>Coraline</strong><br>
+              Música, diseño de producción y diseño de personajes
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="90">
+            <img src="imagenes/premio-paranorman.png" alt="ParaNorman" />
+            <figcaption>
+              <strong>ParaNorman</strong><br>
+              Animación de personajes en largometraje
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="120">
+            <img src="imagenes/premio-kubo.png" alt="Kubo and the Two Strings" />
+            <figcaption>
+              <strong>Kubo and the Two Strings</strong><br>
+              Animación de personajes y diseño de producción
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="150">
+            <img src="imagenes/premio-boxtrolls.png" alt="The Boxtrolls" />
+            <figcaption>
+              <strong>The Boxtrolls</strong><br>
+              Voz y diseño de producción en largometraje animado
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- BAFTA -->
+      <div class="award-row" data-category="bafta" data-aos="fade-up">
+        <h3 class="award-name">BAFTA</h3>
+        <div class="award-row-movies">
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="60">
+            <img src="imagenes/premio-coraline.png" alt="Coraline" />
+            <figcaption>
+              <strong>Coraline</strong><br>
+              BAFTA Children's Award for Best Feature Film
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="90">
+            <img src="imagenes/premio-kubo.png" alt="Kubo and the Two Strings" />
+            <figcaption>
+              <strong>Kubo and the Two Strings</strong><br>
+              Best Animated Film
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- GOLDEN GLOBES -->
+      <div class="award-row" data-category="golden" data-aos="fade-up">
+        <h3 class="award-name">Golden Globes</h3>
+        <div class="award-row-movies">
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="60">
+            <img src="imagenes/premio-link.png" alt="Missing Link" />
+            <figcaption>
+              <strong>Missing Link</strong><br>
+              Best Animated Feature Film
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- VES -->
+      <div class="award-row" data-category="ves" data-aos="fade-up">
+        <h3 class="award-name">Visual Effects Society (VES)</h3>
+        <div class="award-row-movies">
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="60">
+            <img src="imagenes/premio-kubo.png" alt="Kubo and the Two Strings" />
+            <figcaption>
+              <strong>Kubo and the Two Strings</strong><br>
+              Outstanding Visual Effects in an Animated Feature
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="90">
+            <img src="imagenes/premio-link.png" alt="Missing Link" />
+            <figcaption>
+              <strong>Missing Link</strong><br>
+              Outstanding Visual Effects in an Animated Feature · Outstanding Animated Character
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- ACADEMY -->
+      <div class="award-row" data-category="academy" data-aos="fade-up">
+        <h3 class="award-name">Academy Awards</h3>
+        <div class="award-row-movies">
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="60">
+            <img src="imagenes/premio-coraline.png" alt="Coraline" />
+            <figcaption>
+              <strong>Coraline</strong><br>
+              Nominación a Mejor Película Animada
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="90">
+            <img src="imagenes/premio-paranorman.png" alt="ParaNorman" />
+            <figcaption>
+              <strong>ParaNorman</strong><br>
+              Nominación a Mejor Película Animada
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="120">
+            <img src="imagenes/premio-boxtrolls.png" alt="The Boxtrolls" />
+            <figcaption>
+              <strong>The Boxtrolls</strong><br>
+              Nominación a Mejor Película Animada
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="150">
+            <img src="imagenes/premio-kubo.png" alt="Kubo and the Two Strings" />
+            <figcaption>
+              <strong>Kubo and the Two Strings</strong><br>
+              Nominación a Mejor Película Animada
+            </figcaption>
+          </figure>
+
+          <figure class="award-poster" data-aos="fade-up" data-aos-delay="180">
+            <img src="imagenes/premio-link.png" alt="Missing Link" />
+            <figcaption>
+              <strong>Missing Link</strong><br>
+              Nominación a Mejor Película Animada
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 1: CORALINE -->
+<section class="section section-coraline">
+  <div class="section-text section-text-right">
+    <h1>Adentrándonos en el mundo de Coraline</h1>
+    <p>La película más memorable de LAIKA Studios.</p>
+  </div>
+</section>
+
+    <!-- 3) PERSONAJES DE CORALINE -->
+    <section id="personajes-coraline" class="section section-dark">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Los habitantes del Otro Lado</h2>
+          <p>Poné el cursor sobre cada personaje para conocer su rol en la historia.</p>
+        </header>
+
+        <div class="characters-grid small">
+          <article class="character-card"
+                   data-tooltip="El amigo raro que acompaña siempre"
+                   data-audio="audio/coraline-voz.mp3">
+            <img src="imagenes/wybie.png" alt="Wybie" 
+            class="other-character-img other-character-img-wybie"/>
+            <h3>Wybie</h3>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="Una madre perfecta… demasiado perfecta."
+                   data-audio="audio/otra-madre.mp3">
+            <img src="imagenes/other-mother.png" alt="Otra Madre" />
+            <h3>Otra Madre</h3>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="El vecino excéntrico que ve más de lo que parece."
+                   data-audio="audio/bobinsky.mp3">
+            <img src="imagenes/bobinsky.png" alt="Señor Bobinsky" />
+            <h3>Sr. Bobinsky</h3>
+          </article>
+
+          <article class="character-card"
+                   data-tooltip="El gato que no necesita nombre para ser guía y advertencia."
+                   data-audio="audio/gato.mp3">
+            <img src="imagenes/cat.png" alt="El Gato"
+            class="other-character-img other-character-img-cat" />
+            <h3>El Gato</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- ENCUESTA -->
+<section id="survey" class="section section-dark section-chart">
+  <div class="section-inner">
+    <h2>¿Te parece que Coraline es una película para niños?</h2>
+
+    <div
+      class="flourish-embed"
+      data-src="story/3454874"
+      data-height="65vh">
+    </div>
+
+    <p>
+      Se realizó una encuesta a 200 adolescentes nacidos entre 1999-2009. Se les preguntó si creían 
+      que Coraline era una película apropiada para niños, pensando en cómo se sintieron la primera vez que la vieron.
+      <a href="#story/3454874/slide-1"></a>
+    </p>
+
+    <div class="recto izq">
+      <p>★8/10. "Exceptional, but probably not for younger viewers"</p>
+      <a href="#story/3454874/slide-2"></a>
+    </div>
+
+    <p>
+      ★8/10. "Dark, Stylish, Visually Amazing... and not really for young kids."
+      <a href="#story/3454874/slide-3"></a>
+    </p>
+    <p>
+      Vemos que el 65% opina que NO.
+      <a href="#story/3454874/slide-3"></a>
+    </p>
+        <p class="survey-contrast">
+        Sin embargo, Coraline ganó el BAFTA a Children's Award for Best Feature Film,
+        a pesar de que estas sean algunas de sus escenas:
+        <a href="#story/3454874/slide-3" class="survey-contrast-link">
+          <img src="imagenes/coraline-scary1.jpg" alt="Escena inquietante de Coraline" />
+          <img src="imagenes/coraline-scary2.jpg" alt="Otra escena inquietante de Coraline" />
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- 5) IMÁGENES + AOS -->
+    <section id="detalle-visuales" class="section section-dark">
+      <div class="section-inner two-rows">
+        <div class="row-block">
+          <div class="row-image" data-aos="fade-right">
+            <img src="imagenes/set1.png" alt="Set de Coraline" />
+          </div>
+          <div class="row-text">
+            <h2>Escenarios construidos a mano</h2>
+            <p>
+              Cada habitación, cada túnel y cada jardín fue diseñado en miniatura.
+              Coraline no camina por fondos generados por computadora: pisa madera, tela y pintura real.
+            </p>
+          </div>
+        </div>
+
+        <div class="row-block">
+          <div class="row-image" data-aos="fade-right" data-aos-delay="150">
+            <img src="imagenes/set2.png" alt="Detalles del set" />
+          </div>
+          <div class="row-text">
+            <h2>La iluminación</h2>
+            <p>
+              El mismo espacio cambia de tono según el mundo: cálido y gastado en la casa real,
+              intenso y seductor en el Otro Lado. Todo está pensado para acompañar la transformación de Coraline.
+              Más de 500 personas trabajaron en Coraline. Desde artistas escénicos hasta pintores de títeres y el elenco de voces.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) 24 FRAMES EN UN SEGUNDO -->
+    <section id="frames" class="section section-dark frames-section">
+      <div class="section-inner frames-inner">
+        <div class="frames-sticky">
+          <h2>24 fotogramas, 1 segundo de vida</h2>
+          <p>Mientras haces scroll, avanzan los frames que dan movimiento a Coraline.</p>
+          <div class="frame-viewer">
+            <img id="frameImage" src="imagenes/frames/frame-01.png" alt="Frame de Coraline" />
+            <!--<span id="frameCounter">Frame 1 / 24</span>-->
+            <p>Cada animador completó entre 2 y 7 segundos de metraje por semana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) PROCESO DE ARMADO -->
+    <section id="proceso" class="section section-dark">
+      <div class="section-inner proceso-inner">
+        <header class="section-header">
+          <h2>Cómo se construye un mundo</h2>
+          <p>Del boceto al títere terminado, y de ahí al movimiento.</p>
+        </header>
+
+        <div class="proceso-grid">
+          <div class="proceso-item" data-aos="fade-up">
+            <img src="imagenes/boceto.png" alt="Boceto de Coraline" />
+            <h3>1. Boceto</h3>
+            <p>Todo empieza en papel: proporciones, gestos y siluetas que definen a Coraline.</p>
+          </div>
+
+          <div class="proceso-item" data-aos="fade-up" data-aos-delay="150">
+            <img src="imagenes/robot2.png" alt="Armado del puppet" />
+            <h3>2. Armado del títere</h3>
+            <p>Un esqueleto metálico sostiene capas de espuma, silicona, cabello y vestuario.
+              Para los personajes de Coraline, se crearon más de 6.300 piezas faciales de repuesto.
+              Más de 207.000 combinaciones faciales posibles.</p>
+          </div>
+
+          <div class="proceso-item proceso-video" data-aos="fade-up" data-aos-delay="300">
+          <div class="proceso-video-frame">
+            <video id="processVideo" class="process-video" controls playsinline>
+              <source src="imagenes/coraline-process.mp4" type="video/mp4" />
+              Tu navegador no soporta la reproducción de video.
+            </video>
+          </div>
+          <h3>3. Movimiento frame a frame</h3>
+          <p>El animador ajusta milímetros entre cada foto. 24 fotos después, tenemos un segundo de película.</p>
+        </div>
+
+        </div>
+      </div>
+    </section>
+    
+
+<!-- SECCIÓN 2: ESTILO LAIKA -->
+<section class="section section-style-laika">
+  <div class="section-text section-text-center">
+    <h1>Un estilo muy marcado</h1>
+    <h2>Otros mundos, mismas manos</h2>
+  </div>
+</section>
+
+
+    <!-- 8) SECCIÓN VIDEOS POR PELÍCULA -->
+<section id="trailers" class="section section-dark">
+  <div class="section-inner trailers-inner">
+    <header class="section-header">
+      <h2>Behind the scenes de cada película</h2>
+    </header>
+
+    <div class="trailer-wrapper">
+      <!-- Ahora usamos un <video> local en vez de iframe de YouTube -->
+      <video id="trailerVideo" class="trailer-video" controls>
+        <source src="videos/coraline-bts.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video.
+      </video>
+
+      <div class="trailer-buttons">
+        <button class="trailer-btn active" data-video="videos/coraline-bts.mp4">
+          Coraline<br><span>2009</span>
+        </button>
+        <button class="trailer-btn" data-video="videos/paranorman-bts.mp4">
+          ParaNorman<br><span>2012</span>
+        </button>
+        <button class="trailer-btn" data-video="videos/boxtrolls-bts.mp4">
+          The Boxtrolls<br><span>2014</span>
+        </button>
+        <button class="trailer-btn" data-video="videos/kubo-bts.mp4">
+          Kubo and the Two Strings<br><span>2016</span>
+        </button>
+        <button class="trailer-btn" data-video="videos/missing-link-bts.mp4">
+          Missing Link<br><span>2019</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN 3: WILDWOOD -->
+<section class="section section-wildwood">
+  <div class="section-text section-text-center">
+    <h1>Wildwood</h1>
+    <h2>El próximo bosque que arma LAIKA cuadro a cuadro</h2>
+  </div>
+</section>
+
+    <!-- 9) INTRO WILDWOOD -->
+    <section id="wildwood-intro" class="section section-dark">
+      <div class="section-inner wildwood-inner">
+        <div class="wildwood-text">
+          <h2>La puerta que se abre ahora: Wildwood</h2>
+          <p>
+            Después de Coraline, LAIKA se anima a otro bosque encantado.  
+            Wildwood lleva la lógica del stop-motion a una escala aún más grande, con cientos de personajes,
+            multitudes y una ciudad entera en miniatura.
+          </p>
+        </div>
+        <div class="wildwood-image">
+          <img src="imagenes/bird.png" alt="Arte de Wildwood" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 10) SECCIÓN PARTIDA EN DOS HORIZONTALMENTE -->
+    <section id="wildwood-detalle" class="section section-dark split-section">
+      <div class="section-inner split-inner">
+        <!-- Banda superior -->
+        <div class="split-row">
+          <div class="split-text">
+            <h3>Un bosque que respira</h3>
+            <p>
+              La vegetación de Wildwood se construye capa por capa. Cada árbol se ilumina de manera distinta
+              según la escena, para que el bosque parezca vivo y cambiante.
+            </p>
+          </div>
+          <div class="split-image">
+            <img src="imagenes/wildwood4.png" alt="Bosque de Wildwood" />
+          </div>
+        </div>
+
+        <!-- Banda inferior -->
+        <div class="split-row">
+          <div class="split-image">
+            <img src="imagenes/wildwood3.png" alt="Ciudad de Wildwood" />
+          </div>
+          <div class="split-text">
+            <h3>Miniaturas en escala de ciudad</h3>
+            <p>
+              Calles, tranvías y edificios completos se construyen para unos pocos segundos en pantalla,
+              manteniendo la obsesión por el detalle que empezó con Coraline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  <!-- SECCIÓN EPÍLOGO INTERACTIVO -->
+  <section id="epilogo" class="section section-dark section-epilogo">
+    <div class="section-inner epilogo-inner">
+      <!-- Columna izquierda: imagen que cambia al hover -->
+      <div class="epilogo-left" data-aos="zoom-in-up">
+        <div class="hover-card">
+          <h2>De maqueta a universo</h2>
+
+          <div class="hover-image">
+            <!-- imagen “antes” -->
+            <img
+              src="imagenes/ave1.png"
+              alt="Puppet y set sin iluminar"
+              class="hover-img base"
+            />
+            <!-- imagen “después” -->
+            <img
+              src="imagenes/ave2.png"
+              alt="Puppet en la escena final iluminada"
+              class="hover-img hover"
+            />
+          </div>
+
+          <p class="hover-caption">
+            Pasá el cursor por la imagen para ver cómo un set en silencio se convierte en una escena lista para filmar.
+          </p>
+        </div>
+      </div>
+
+      <!-- Columna derecha: otra imagen + texto de cierre -->
+      <div class="epilogo-right" data-aos="fade-left" data-aos-delay="150">
+        <img
+          src="imagenes/wildwood5.png"
+          alt="Mesa de trabajo en el estudio de LAIKA"
+          class="epilogo-static"
+        />
+        <p class="epilogo-text">
+          Detrás de cada plano hay cables, alambres, bocetos y huellas de dedos en la plastilina.
+          Gracias por recorrer este viaje cuadro a cuadro. Abajo podés ver las fuentes y créditos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<section id="frame-by-frame" class="section">
+  <div class="section-text section-text-center">
+    <h2 class="final-quote">
+      Cada personaje, cada escena, cada segundo — hecho a mano con precisión y paciencia.
+      El legado de LAIKA vive en los detalles de la animación cuadro a cuadro.
+    </h2>
+  </div>
+</section>
+
+
+  <!-- SECCIÓN FINAL: FRAME BY FRAME -->
+  <section id="frame-by-frame" class="section section-final-hero">
+    <div class="section-text section-text-center">
+    </div>
+  </section>
+<!-- FOOTER PEQUEÑO -->
+<footer id="final" class="footer-simple">
+  <p class="footer-meta">
+    Fuentes de datos: Box Office Mojo, IMDb, sitio oficial de LAIKA Studios.
+  </p>
+  <p class="footer-credit">
+    Hecho por <strong>Juana Arslanian</strong> · Experiencia de scrollytelling sobre LAIKA Studios · 2009–2025
+  </p>
+</footer>
+
+ <audio id="bg-audio" src="audio/song.mp3" preload="auto"></audio>
+
+  <button id="bg-audio-toggle" class="audio-toggle" aria-label="Activar o pausar música">
+  ♪
+  </button>
+
+  </main>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+  <!-- Flourish: una sola vez, al final -->
+  <script src="https://public.flourish.studio/resources/embed.js"></script>
+  <script src="https://cdn.flourish.rocks/flourish-scrolly-v3.1.0.min.js" type="text/javascript"></script>
+  <script type="text/javascript">
+    initFlourishScrolly();
+  </script>
+</body>
+</html>
